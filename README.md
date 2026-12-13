@@ -66,9 +66,19 @@ I specialize in frontend development, backend API development, database manageme
 <a href="https://github.com/Bharath-6384">
 <img src="https://img.shields.io/badge/GitHub-Bharath--6384-181717?style=for-the-badge&logo=github" />
 </a>
+<a href="https://www.linkedin.com/in/bharathkumar-k-54312a289">
+<img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 <a href="mailto:bharathkumar.kofficial@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
+</p>
+
+---
+
+### 💡 Building Scalable Solutions. Turning Ideas into Reality.
+
+⭐ Thanks for visiting my GitHub profile!
 </p>
 
 ---
