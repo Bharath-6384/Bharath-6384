@@ -82,7 +82,3 @@ I specialize in frontend development, backend API development, database manageme
 </p>
 
 ---
-
-### 💡 Building Scalable Solutions. Turning Ideas into Reality.
-
-⭐ Thanks for visiting my GitHub profile!
